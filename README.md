@@ -1,6 +1,6 @@
 # US case law: The trial and other courts of New York
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the trial and other courts of New York, United States, which global-law reads at `united-states/new-york-other-courts/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the trial and other courts of New York, United States, which global-law reads at `united-states/new-york/other-courts/caselaw/`.
 
 Every published opinion of the trial and other courts of New York in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 204,322 decisions from 1682-10-06 to the end of the source (Misc.2d, Misc., N.Y.S., N.Y. Sup. Ct., N.Y. St. Rep., How. Pr., Misc.3d, N.Y. Super. Ct., Barb., Wend., Johns., Daly (N.Y.) and 52 more).
